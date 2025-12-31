@@ -1,6 +1,12 @@
 [package]
 name = "startail"
-version = "0.1.0"
-edition = "2024"
+version = "0.0.2"
+authors = ["fn-a <mr.fna.co@gmail.com>"]
+edition = "2021"
+description = "3D Satellite Tracking System using Bevy"
+license = "MIT"
 
 [dependencies]
+bevy = "^0.17"
+sgp4 = "^2.3"
+chrono = "0.4"
