@@ -1,8 +1,8 @@
 [package]
 name = "startail"
-version = "0.0.2"
+version = "0.0.3"
 authors = ["fn-a <mr.fna.co@gmail.com>"]
-edition = "2021"
+edition = "2024"
 repository = "https://github.com/fn-a/startail"
 description = "3D Satellite Tracking System using Bevy"
 license = "MIT"
